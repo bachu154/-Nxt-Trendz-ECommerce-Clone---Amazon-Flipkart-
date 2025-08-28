@@ -2,6 +2,11 @@ In this project, let's build a **Nxt Trendz - Cart Features** by applying the co
 
 ### Refer to the video below:
 
+
+https://github.com/user-attachments/assets/b3a3e0ef-0761-4074-a35c-4002462503fd
+
+
+
 <br/>
 <div style="text-align: center;">
   <video style="max-width:70%;box-shadow:0 2.8px 2.2px rgba(0, 0, 0, 0.12);outline:none;" loop="true" autoplay="autoplay" controls="controls" muted>
